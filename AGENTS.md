@@ -90,7 +90,5 @@ Related Issue: #<issue-number>
 
 ## 品牌视觉规范 / Brand Identity
 
-- **Logo**：以 `assets/brand/edgeever-icon.svg` 为准；修改后执行 `bun run prepare:brand:icons` 同步各平台资源。
-- **浅色炭灰基调（全端共用）**：以柔和炭灰替代纯黑，浅色模式避免纯黑文字和大面积纯黑按钮。
-- **产品 UI（`apps/web`）**：复用 `apps/web/src/styles/globals.css` 现有语义色与品牌绿 token，不另起色系；调整色阶时同步维护 `apps/web/src/lib/ui-palette.test.mjs`。
-- **官网（`apps/site`）**：遵循 Bear 编辑风克制留白（纯白底、无边框浅灰卡片、炭灰排版、青瓷绿强调），复用 `apps/site/src/styles/global.css` 与 `brand.css`（保持 `brand-gamut.test.mjs` 通过）；叙事区可配低饱和有机色块，避免炫光渐变、粒子动效与密集描边。
+- **品牌色**：复用现有的 UI 黑灰配色，Logo 图形色 `#07130B`。
+- 修改 Logo 后执行 `bun run prepare:brand:icons` 同步各平台资源。
